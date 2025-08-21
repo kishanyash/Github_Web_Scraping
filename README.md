@@ -1,9 +1,33 @@
-# Github Trending Tracker
+# 🚀 GitHub Trending Tracker  
 
-### Installation Instruction
+Stay ahead of the curve by tracking the **hottest repositories on GitHub** 🔥.  
+This project uses **web scraping with BeautifulSoup** to fetch trending repositories, helping developers explore new projects and stay updated with the open-source world.  
 
+---
+
+## ✨ Features
+- 📊 **Trending Repositories** – Scrapes and displays trending GitHub repositories.  
+- 🕒 **Daily / Weekly Trends** – Stay updated with fresh data regularly.  
+- 🔍 **Language Filter** – Filter trending repos by programming language.  
+- 🌐 **Lightweight & Simple** – Straightforward scraping with Python.  
+
+---
+
+## 📸 Preview
+<img width="868" height="545" alt="image" src="https://github.com/user-attachments/assets/970cce35-208c-4089-a699-207fb5418fc5" />
+
+---
+
+## 🛠️ Tech Stack
+- **Language:** Python 🐍  
+- **Libraries:** BeautifulSoup, Requests  
+- **Other Tools:** Streamlit (for UI)  
+
+---
+
+## 🚀 Getting Started
+
+### 1️⃣ Clone the Repository
 ```bash
-conda create -n github_star_repo python=3.11 -y
-conda activate github_star_repo
-pip install -r requirements.txt
-```
+git clone https://github.com/kishanyash/Github_Web_Scraping.git
+cd Github_Web_Scraping
